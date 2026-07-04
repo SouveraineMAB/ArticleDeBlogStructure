@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Article de blog structuré</title>
+</head>
+<body>
+
+    <!-- HEADER : l'entete de la page -->
+    <header>
+        <h1>La vie à l'université : entre défis et opportunités</h1>
+        <p><strong>Auteur</strong> : Souveraine Mab</p>
+        <p><strong>Catégorie</strong> : Education</p>
+    </header>
+
+    <!-- NAV : navigation -->
+     <nav>
+        <ul>
+            <li><a href="">Accueil</a></li>
+            <li><a href="">Articles</a></li>
+            <li><a href="">Contacts</a></li>
+        </ul>
+     </nav>
+
+     <!-- MAIN : Contenu Principal -->
+      <main>
+        <article>
+            <h2> Introduction</h2>
+            <p>
+                L'université est une étape importante dans la vie d'un etudiant.
+                Elle répresente un lieu d' apprentissage, d'independance et de développement personnel.
+            </p>
+
+            <h2>Une experience enrichissante</h2>
+            <p>
+                A l'université, on apprends non seulement des connaissances académiques,
+                mais aussi des competences essentielles comme la gesion de temps et la discipline.
+            </p>
+
+            <figure>
+                <img src="images/universite.jpg" alt="Université moderne">
+                <figcaption>Université</figcaption>
+            </figure>
+
+            <blockquote>
+               "L'éducation est l'arme la plus puissante pour changer le monde" 
+            </blockquote>
+
+            <h2> Les Defis rencontrés</h2>
+            <p>
+                Malgrés ses avantages,la vie universitaire peut etre difficile :
+                pression des examens, gestion du stress et adaptation à un nouvel environnement.
+            </p>
+        </article>
+
+        <!-- TABLEAU -->
+         <section>
+            <caption>Résumé  des avantages et défis</caption> 
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>avantages</th>
+                        <th>Défis</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>apprentissage approfondi</td>
+                        <td>Stress des exmans</td>
+                    </tr>
+                    <tr>
+                        <td>independance</td>
+                        <td>Gestion du temps</td>
+                    </tr>
+                     <tr>
+                        <td>opportunités professionnelles</td>
+                        <td>Charges de travail</td>
+                    </tr>
+                </tbody>
+            </table>
+         </section>
+
+         <!-- COMMENTAIRES -->
+          <section>
+            <h2>Commentaires</h2>
+
+            <form method="post" action="#">
+                <label for="nom">Nom</label>
+                <input id = "nom" type="text" required>
+
+                <label for="email">Email</label>
+                <input id = "email" type="email" required>
+
+                <label for="message">Votre Commentaire</label>
+                <textarea id="message" name="message" required></textarea>
+
+                <button type="submit">Envoyer</button>
+            </form>
+          </section>
+
+           <!-- SIDEBAR -->
+        <aside>
+            <h3>Articles récents</h3>
+            <ul>
+                <li>Comment réussir ses etudes</li>
+                <li>Organisations du temps</li>
+                <li>Motivations quotidiennes</li>
+            </ul>
+
+            <h3>Catégorie</h3>
+            <ul>
+                <li>Education</li>
+                <li>Developpement personnel</li>
+                <li>Tech</li>
+            </ul>
+        </aside>
+      </main>
+
+            
+
+</body>
+</html>
